@@ -27,7 +27,9 @@
 </p>
 
 ---
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=ABOUT%20ME&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
+</p>
 
 
 - 🎓 Network Student at **MSU-IIT**
