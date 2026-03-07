@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=900&lines=CYBERSECURITY+%7C+UI%2FUX+%7C+FRONT-END+%7C+WEB+SCRAPING;BLACK+AND+WHITE+MANGA+ENERGY;NETWORKING+%7C+CLOUD+%7C+LEARNING+EVERY+DAY" alt="Subtitle" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=900&lines=CYBERSECURITY+%7C+UI%2FUX+%7C+FRONT-END+%7C+WEB+SCRAPING;NETWORKING+%7C+CLOUD+%7C+LEARNING+EVERY+DAY" alt="Subtitle" />
 </p>
 
 <p align="center">
