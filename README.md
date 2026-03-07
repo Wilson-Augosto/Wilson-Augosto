@@ -1,14 +1,10 @@
-<table>
-  <tr>
-    <td width="14%" align="center">
-      <img src="./assets/re108-cyber.gif" width="100%" alt="Left Cyber Backdrop" />
-      <br><br>
-      <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=13&duration=2400&pause=800&color=00F7FF&center=true&vCenter=true&width=140&lines=CYBER;UI%2FUX;FRONT-END" alt="Left Panel" />
-    </td>
-
-    <td width="72%" align="center">
-
-<img src="./assets/re108-cyber.gif" width="100%" alt="Cyber Banner" />
+<div align="center">
+  <img 
+    src="https://tenor.com/b2pTf.gif" 
+    alt="Cyber Banner" 
+    width="100%" 
+  />
+</div>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=34&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=800&lines=WILSON" alt="Wilson Title" />
@@ -70,6 +66,78 @@
 ---
 
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=PROJECTS&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
+</p>
+
+<table align="center">
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/wilson-augosto">
+        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="Web Scraping Project" />
+      </a>
+      <br><br>
+      <b>Web Scraping Projects</b>
+      <br>
+      Python scripts for extracting, cleaning, and processing structured data.
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/wilson-augosto">
+        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="Front-End Project" />
+      </a>
+      <br><br>
+      <b>Front-End Projects</b>
+      <br>
+      Responsive interfaces using HTML, CSS, JavaScript, and modern layouts.
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/wilson-augosto">
+        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="UI UX Project" />
+      </a>
+      <br><br>
+      <b>UI/UX Concepts</b>
+      <br>
+      Clean visual designs, wireframes, and user-centered interface ideas.
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<table align="center">
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/wilson-augosto">
+        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="Networking Project" />
+      </a>
+      <br><br>
+      <b>Networking Labs</b>
+      <br>
+      Router, switch, subnetting, CLI, and network configuration activities.
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/wilson-augosto">
+        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="Cybersecurity Project" />
+      </a>
+      <br><br>
+      <b>Cybersecurity Learning</b>
+      <br>
+      Security awareness, Linux practice, and foundational cyber projects.
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/wilson-augosto">
+        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="Cloud Project" />
+      </a>
+      <br><br>
+      <b>Cloud Exploration</b>
+      <br>
+      AWS and cloud-related hands-on learning, labs, and experiments.
+    </td>
+  </tr>
+</table>
+
+---
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=GITHUB%20STATS&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
 </p>
 
@@ -85,24 +153,5 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=CURRENTLY%20BUILDING&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
-</p>
-
-- Responsive front-end interfaces  
-- UI/UX-inspired layouts  
-- Python web scraping scripts  
-- Networking and cybersecurity foundations  
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:081018,50:10324a,100:081018&height=110&section=footer" />
 </p>
-
-    </td>
-
-    <td width="14%" align="center">
-      <img src="./assets/re108-cyber.gif" width="100%" alt="Right Cyber Backdrop" />
-      <br><br>
-      <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=13&duration=2400&pause=800&color=00F7FF&center=true&vCenter=true&width=140&lines=SCRAPING;NETWORK;CLOUD" alt="Right Panel" />
-    </td>
-  </tr>
-</table>
