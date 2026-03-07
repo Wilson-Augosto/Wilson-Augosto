@@ -10,11 +10,11 @@
 </div>
 
 # Hi 👋, I'm Wilson
-### 🚀 Network Student from MSU-IIT | Cybersecurity, UI/UX, Front-End, and Web Scraping Enthusiast
-
 <p>
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Cybersecurity+%7C+Networking+%7C+Front-End;UI%2FUX+Design+%7C+Web+Scraping+%7C+Cloud;Learning%2C+Building%2C+and+Growing+Every+Day" alt="Typing SVG" />
 </p>
+
+### 🚀 Network Student from MSU-IIT | Cybersecurity, UI/UX, Front-End, and Web Scraping Enthusiast
 
 <p>
   <a href="https://facebook.com/" target="_blank">
