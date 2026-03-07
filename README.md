@@ -3,12 +3,12 @@
     src="https://tenor.com/b2pTf.gif" 
     alt="Cyber Banner" 
     width="100%" 
+    
   />
 </div>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=34&duration=2600&pause=900&color=000000&center=true&vCenter=true&width=800&lines=WILSON" alt="Wilson Title" />
 </p>
-
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Rajdhani&size=20&duration=2600&pause=900&color=000000&center=true&vCenter=true&width=800&lines=Cybersecurity+%7C+UI%2FUX+%7C+Front-End+%7C+Web+Scraping;Network+Student+from+MSU-IIT;Building+and+Learning+Every+Day" alt="Subtitle" />
 </p>
