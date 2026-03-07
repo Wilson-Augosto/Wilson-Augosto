@@ -1,7 +1,13 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/6a/8e/4d/6a8e4d2b450f10d3733422efc4e95526.gif" width="100%" alt="3D Cyber Background"/>
-
+<div align="center">
+  <img 
+    src="https://media1.tenor.com/m/St4mmHhh2RQAAAAd/gojo.gif" 
+    alt="Gojo Banner" 
+    width="100%" 
+    style="border-radius: 18px;" 
+  />
+</div>
 # Hi 👋, I'm Wilson
 ### 🚀 Network Student from MSU-IIT | Cybersecurity, UI/UX, Front-End, and Web Scraping Enthusiast
 
