@@ -8,7 +8,7 @@
   />
 </div>
 
-<h1 align="center">WILSON</h1>
+<h1 align="center">WILSON/WAEL</h1>
 <h3 align="center">Network Student • Cybersecurity • UI/UX • Front-End • Web Scraping</h3>
 
 <p align="center">
