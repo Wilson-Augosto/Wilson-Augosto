@@ -5,16 +5,15 @@
     src="https://media1.tenor.com/m/St4mmHhh2RQAAAAd/gojo.gif" 
     alt="Gojo Banner" 
     width="100%" 
-    style="border-radius: 18px;" 
   />
 </div>
 
-# Hi, I'm Wilson/Wael
-<p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Cybersecurity+%7C+Networking+%7C+Front-End;UI%2FUX+Design+%7C+Web+Scraping+%7C+Cloud;Learning%2C+Building%2C+and+Growing+Every+Day" alt="Typing SVG" />
-</p>
+<h1 align="center">WILSON</h1>
+<h3 align="center">Network Student • Cybersecurity • UI/UX • Front-End • Web Scraping</h3>
 
-### 🚀 Network Student from MSU-IIT | Cybersecurity, UI/UX, Front-End, and Web Scraping Enthusiast
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=32&duration=2800&pause=900&color=111111&center=true&vCenter=true&width=900&lines=BLACK+%26+WHITE+MANGA+STYLE;CYBERSECURITY+%7C+UI%2FUX+%7C+FRONT-END;WEB+SCRAPING+%7C+NETWORKING" alt="Typing SVG" />
+</p>
 
 <p>
   <a href="https://facebook.com/" target="_blank">
