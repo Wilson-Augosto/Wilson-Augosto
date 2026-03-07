@@ -1,17 +1,21 @@
-<div align="center">
-  <img 
-    src="https://media1.tenor.com/m/St4mmHhh2RQAAAAd/gojo.gif" 
-    alt="Gojo Manga Banner" 
-    width="100%" 
-  />
-</div>
+<table>
+  <tr>
+    <td width="18%" align="center">
+      <img src="https://media1.tenor.com/m/St4mmHhh2RQAAAAd/gojo.gif" width="100%" alt="Left Manga Backdrop" />
+      <br><br>
+      <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=14&duration=2500&pause=800&color=111111&center=true&vCenter=true&width=160&lines=CYBER;UI%2FUX;SCRAPING" alt="Left Side Text" />
+    </td>
+
+    <td width="64%" align="center">
+
+<img src="https://media1.tenor.com/m/St4mmHhh2RQAAAAd/gojo.gif" width="100%" alt="Main Banner" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=38&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=900&lines=WAEL" alt="Wilson Title" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=38&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=700&lines=WILSON" alt="Wilson Title" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=900&lines=CYBERSECURITY+%7C+UI%2FUX+%7C+FRONT-END+%7C+WEB+SCRAPING;NETWORKING+%7C+CLOUD+%7C+LEARNING+EVERY+DAY" alt="Subtitle" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=20&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=700&lines=CYBERSECURITY+%7C+UI%2FUX+%7C+FRONT-END;WEB+SCRAPING+%7C+NETWORKING+%7C+CLOUD" alt="Subtitle" />
 </p>
 
 <p align="center">
@@ -29,31 +33,26 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=65&section=header&text=ABOUT%20ME&fontColor=ffffff&fontSize=30&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=60&section=header&text=ABOUT%20ME&fontColor=ffffff&fontSize=28&animation=fadeIn" />
 </p>
 
-- 🎓 Network Student at **MSU-IIT**
-- 🔐 Interested in **Cybersecurity**
-- 🎨 Exploring **UI/UX Design**
-- 💻 Building **Front-End Projects**
-- 🕸️ Practicing **Web Scraping**
+- 🎓 Network Student at **MSU-IIT**  
+- 🔐 Interested in **Cybersecurity**  
+- 🎨 Exploring **UI/UX**  
+- 💻 Building **Front-End Projects**  
+- 🕸️ Practicing **Web Scraping**  
 - 🌱 Learning **Linux, AWS, and security tools**
-- 📧 **augostowilson07@gmail.com**
-
----
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=65&section=header&text=TECH%20STACK&fontColor=ffffff&fontSize=30&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=60&section=header&text=TECH%20STACK&fontColor=ffffff&fontSize=28&animation=fadeIn" />
 </p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,cpp,mysql,laravel,aws,git,vscode,linux&theme=light" />
 </p>
 
----
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=65&section=header&text=FOCUS%20AREAS&fontColor=ffffff&fontSize=30&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=60&section=header&text=FOCUS%20AREAS&fontColor=ffffff&fontSize=28&animation=fadeIn" />
 </p>
 
 <p align="center">
@@ -64,34 +63,12 @@
   <img src="https://img.shields.io/badge/NETWORKING-000000?style=for-the-badge&logo=cisco&logoColor=white" />
 </p>
 
----
+    </td>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=65&section=header&text=GITHUB%20STATS&fontColor=ffffff&fontSize=30&animation=fadeIn" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wilson-augosto&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=wilson-augosto&layout=compact&theme=default&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wilson-augosto&theme=default&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=65&section=header&text=CURRENTLY%20BUILDING&fontColor=ffffff&fontSize=30&animation=fadeIn" />
-</p>
-
-- Responsive front-end projects  
-- UI/UX-inspired layouts  
-- Python web scraping scripts  
-- Networking and cybersecurity foundations  
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:444444,100:111111&height=120&section=footer" />
-</p>
+    <td width="18%" align="center">
+      <img src="https://media1.tenor.com/m/St4mmHhh2RQAAAAd/gojo.gif" width="100%" alt="Right Manga Backdrop" />
+      <br><br>
+      <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=14&duration=2500&pause=800&color=111111&center=true&vCenter=true&width=160&lines=NETWORK;CLOUD;DESIGN" alt="Right Side Text" />
+    </td>
+  </tr>
+</table>
