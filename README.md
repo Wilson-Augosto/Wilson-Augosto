@@ -8,8 +8,8 @@
   />
 </div>
 
-<h1 align="center">Hi 👋, I'm Wilson</h1>
-<h3 align="center">🚀 Network Student from MSU-IIT | Future Cybersecurity Enthusiast 🔐 | Front-End & Web Scraping Explorer</h3>
+<h1 align="center">Hi, I'm Wilson/Wael</h1>
+<h3 align="center"> Network Student from MSU-IIT | Future Cybersecurity Enthusiast 🔐 | Front-End & Web Scraping Explorer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Networking+%7C+Cybersecurity+%7C+Front-End;UI%2FUX+Design+%7C+Web+Scraping+%7C+Cloud;Learning%2C+Building%2C+and+Improving+Every+Day" alt="Typing SVG" />
