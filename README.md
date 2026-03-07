@@ -1,41 +1,15 @@
-<!-- 3D Cyber Banner -->
 <div align="center">
-  <img 
-    src="https://i.pinimg.com/originals/6a/8e/4d/6a8e4d2b450f10d3733422efc4e95526.gif" 
-    alt="Cyber Banner" 
-    width="100%" 
-    style="border-radius: 18px;" 
-  />
-</div>
 
-<h1 align="center">Hi, I'm Wilson/Wael</h1>
-<h3 align="center"> Network Student from MSU-IIT | Future Cybersecurity Enthusiast 🔐 | Front-End & Web Scraping Explorer</h3>
+<img src="https://i.pinimg.com/originals/6a/8e/4d/6a8e4d2b450f10d3733422efc4e95526.gif" width="100%" alt="3D Cyber Background"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Networking+%7C+Cybersecurity+%7C+Front-End;UI%2FUX+Design+%7C+Web+Scraping+%7C+Cloud;Learning%2C+Building%2C+and+Improving+Every+Day" alt="Typing SVG" />
+# Hi 👋, I'm Wilson
+### 🚀 Network Student from MSU-IIT | Cybersecurity, UI/UX, Front-End, and Web Scraping Enthusiast
+
+<p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Cybersecurity+%7C+Networking+%7C+Front-End;UI%2FUX+Design+%7C+Web+Scraping+%7C+Cloud;Learning%2C+Building%2C+and+Growing+Every+Day" alt="Typing SVG" />
 </p>
 
----
-
-## 🌌 About Me
-
-<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-- 🎓 I’m a **Network Student at MSU-IIT**
-- 🔐 Interested in **Cybersecurity, Networking, and Cloud**
-- 🎨 Exploring **UI/UX Design and Front-End Development**
-- 🕸️ Building skills in **Web Scraping and Data Extraction**
-- 🌱 Currently learning more about **Linux, AWS, and Security Tools**
-- 🤝 Open to **collaborations, internships, and tech discussions**
-- 📫 Reach me at: **augostowilson07@gmail.com**
-
-<br><br>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
+<p>
   <a href="https://facebook.com/" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
@@ -46,6 +20,19 @@
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
+
+</div>
+
+---
+
+## 🌌 About Me
+
+- 🎓 Network Student at **MSU-IIT**
+- 🔐 Interested in **Cybersecurity, Networking, and Cloud**
+- 🎨 Exploring **UI/UX Design and Front-End Development**
+- 🕸️ Building projects in **Web Scraping and Data Processing**
+- 🌱 Currently improving my skills in **Linux, AWS, and Security Tools**
+- 📫 Reach me at **augostowilson07@gmail.com**
 
 ---
 
@@ -74,7 +61,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=wilson-augosto&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=wilson-augosto&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=wilson-augosto&show_icons=true&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" height="170" />
 </p>
 
 <p align="center">
@@ -85,15 +72,10 @@
 
 ## 🚀 What I’m Working On
 
-<p align="center">
-  🔹 Front-End Projects and Responsive Web Interfaces  
-  <br>
-  🔹 UI/UX-Inspired Layouts and Design Improvements  
-  <br>
-  🔹 Web Scraping Scripts for Data Collection and Processing  
-  <br>
-  🔹 Networking, Linux, and Cybersecurity Fundamentals  
-</p>
+- Responsive front-end projects
+- UI/UX-inspired interfaces
+- Web scraping scripts for data collection
+- Networking and cybersecurity fundamentals
 
 ---
 
@@ -102,17 +84,7 @@
 <p align="center">
   <i>"Networking isn’t just about cables, it’s about connecting people too."</i>
   <br><br>
-  😆 <b>Fun fact:</b> I know how to eat with my mouth closed — elite skill unlocked.
-</p>
-
----
-
-## 📩 Let’s Connect
-
-<p align="center">
-  💼 Open to collaborations, internships, and tech discussions
-  <br>
-  📧 <b>Email:</b> augostowilson07@gmail.com
+  😆 <b>Fun fact:</b> I know how to eat with my mouth closed.
 </p>
 
 ---
