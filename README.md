@@ -8,7 +8,7 @@
   
 </div>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Audiowide&size=42&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=900&lines=WILSON" alt="Wilson Title" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Audiowide&size=42&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=900&lines=WILSON/WAEL" alt="Wilson Title" />
 </p>
 
 <p align="center">
