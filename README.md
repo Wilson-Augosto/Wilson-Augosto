@@ -12,7 +12,7 @@
 <h3 align="center">Network Student • Cybersecurity • UI/UX • Front-End • Web Scraping</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=32&duration=2800&pause=900&color=111111&center=true&vCenter=true&width=900&lines=BLACK+%26+WHITE+MANGA+STYLE;CYBERSECURITY+%7C+UI%2FUX+%7C+FRONT-END;WEB+SCRAPING+%7C+NETWORKING" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=32&duration=2800&pause=900&color=111111&center=true&vCenter=true&width=900&lines=CYBERSECURITY+%7C+UI%2FUX+%7C+FRONT-END;WEB+SCRAPING+%7C+NETWORKING" alt="Typing SVG" />
 </p>
 
 <p>
