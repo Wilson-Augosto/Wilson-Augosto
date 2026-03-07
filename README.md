@@ -14,7 +14,8 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Rajdhani&size=20&duration=2600&pause=900&color=000000&center=true&vCenter=true&width=800&lines=Cybersecurity+%7C+UI%2FUX+%7C+Front-End+%7C+Web+Scraping;Network+Student+from+MSU-IIT;Building+and+Learning+Every+Day" alt="Subtitle" />
 </p>
 
-<a href="mailto:augostowilson07@gmail.com">
+<p align="center">
+  <a href="mailto:augostowilson07@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-05070A?style=for-the-badge&logo=gmail&logoColor=00F7FF&labelColor=05070A" />
   </a>
   <a href="https://facebook.com/" target="_blank">
@@ -23,6 +24,7 @@
   <a href="https://instagram.com/" target="_blank">
     <img src="https://img.shields.io/badge/INSTAGRAM-05070A?style=for-the-badge&logo=instagram&logoColor=00F7FF&labelColor=05070A" />
   </a>
+</p>
 
 ---
 
