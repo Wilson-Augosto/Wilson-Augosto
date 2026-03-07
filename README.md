@@ -8,6 +8,7 @@
     style="border-radius: 18px;" 
   />
 </div>
+
 # Hi 👋, I'm Wilson
 ### 🚀 Network Student from MSU-IIT | Cybersecurity, UI/UX, Front-End, and Web Scraping Enthusiast
 
