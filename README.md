@@ -1,6 +1,6 @@
 <div align="center">
 
-<div class="tenor-gif-embed" data-postid="5394791839932995860" data-share-method="host" data-aspect-ratio="1.76596" data-width="100%"><a href="https://tenor.com/view/gojo-gif-5394791839932995860">Gojo GIF</a>from <a href="https://tenor.com/search/gojo-gifs">Gojo GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+<img src="https://i.pinimg.com/originals/6a/8e/4d/6a8e4d2b450f10d3733422efc4e95526.gif" width="100%" alt="3D Cyber Background"/>
 
 # Hi 👋, I'm Wilson
 ### 🚀 Network Student from MSU-IIT | Cybersecurity, UI/UX, Front-End, and Web Scraping Enthusiast
