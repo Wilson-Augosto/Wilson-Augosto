@@ -2,17 +2,16 @@
   <img 
     src="https://64.media.tumblr.com/dff95a87fa4d50d5caca156e3cb292bc/5e6ca662833f3237-dc/s1920x1080/cf8fe6fa4597d8a7879676eaffc62238415dca40.gif" 
     alt="Cyber Animation"
-    width="5000"
+    width="100%"
   />
 </div>
-  
-</div>
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Audiowide&size=42&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=900&lines=WILSON/WAEL" alt="Wilson Title" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Audiowide&size=42&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=1000&lines=WILSON+%2F+WAEL" alt="Wilson Title" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=2600&pause=900&color=7DF9FF&center=true&vCenter=true&width=1000&lines=Cybersecurity+%7C+UI%2FUX+%7C+Front-End+%7C+Web+Scraping;Network+Student+from+MSU-IIT;Building+and+Learning+Every+Day" alt="Subtitle" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2600&pause=900&color=7DF9FF&center=true&vCenter=true&width=1200&lines=Junior+Cybersecurity+Analyst+%7C+Network+Technician;Cybersecurity+%7C+UI%2FUX+%7C+Front-End+%7C+Web+Scraping;Network+Student+from+MSU-IIT;Building+and+Learning+Every+Day" alt="Subtitle" />
 </p>
 
 <p align="center">
@@ -28,19 +27,18 @@
 </p>
 
 ---
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=ABOUT%20ME&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
 </p>
 
-
 - 🎓 Network Student at **MSU-IIT**
-- 🔐 Interested in **Cybersecurity**
+- 🔐 Aspiring **Junior Cybersecurity Analyst**
+- 🌐 Developing skills as a **Network Technician**
 - 🎨 Exploring **UI/UX Design**
 - 💻 Building **Front-End Projects**
 - 🕸️ Practicing **Web Scraping**
-- 🌱 Learning **Linux, AWS, and Security Tools**
-
----
+- 🌱 Learning **Linux, AWS, Networking, and Security Tools**
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=TECH%20STACK&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
