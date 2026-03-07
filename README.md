@@ -1,6 +1,4 @@
 <div align="center">
-
-<div align="center">
   <img 
     src="https://media1.tenor.com/m/St4mmHhh2RQAAAAd/gojo.gif" 
     alt="Gojo Banner" 
@@ -8,93 +6,56 @@
   />
 </div>
 
-<h1 align="center">WILSON/WAEL</h1>
-<h3 align="center">Network Student • Cybersecurity • UI/UX • Front-End • Web Scraping</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=38&duration=2600&pause=1000&color=111111&center=true&vCenter=true&width=900&lines=WILSON" alt="Wilson Title" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=32&duration=2800&pause=900&color=111111&center=true&vCenter=true&width=900&lines=CYBERSECURITY+%7C+UI%2FUX+%7C+FRONT-END;WEB+SCRAPING+%7C+NETWORKING" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=20&duration=2600&pause=1000&color=111111&center=true&vCenter=true&width=900&lines=CYBERSECURITY+%7C+UI%2FUX+%7C+FRONT-END+%7C+WEB+SCRAPING" alt="Subtitle" />
 </p>
-
-<p>
-  <a href="https://facebook.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:augostowilson07@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-</div>
 
 ---
 
-## 🌌 About Me
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=60&section=header&text=ABOUT%20ME&fontColor=ffffff&fontSize=28&animation=fadeIn" />
+</p>
 
 - 🎓 Network Student at **MSU-IIT**
-- 🔐 Interested in **Cybersecurity, Networking, and Cloud**
-- 🎨 Exploring **UI/UX Design and Front-End Development**
-- 🕸️ Building projects in **Web Scraping and Data Processing**
-- 🌱 Currently improving my skills in **Linux, AWS, and Security Tools**
-- 📫 Reach me at **augostowilson07@gmail.com**
-
----
-
-## 🛠️ Tech Stack
+- 🔐 Interested in **Cybersecurity**
+- 🎨 Exploring **UI/UX**
+- 💻 Building **Front-End Projects**
+- 🕸️ Practicing **Web Scraping**
+- 🌱 Learning **Linux, AWS, and security tools**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,cpp,mysql,laravel,aws,git,vscode,linux,android,unity,unreal&theme=dark" />
-</p>
-
----
-
-## 🎯 Focus Areas
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Networking-0A192F?style=for-the-badge&logo=cisco&logoColor=00F7FF" />
-  <img src="https://img.shields.io/badge/Cybersecurity-111111?style=for-the-badge&logo=hackthebox&logoColor=39FF14" />
-  <img src="https://img.shields.io/badge/UI%2FUX-1E1E2E?style=for-the-badge&logo=figma&logoColor=F24E1E" />
-  <img src="https://img.shields.io/badge/Front--End-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Web_Scraping-121212?style=for-the-badge&logo=python&logoColor=FFD43B" />
-  <img src="https://img.shields.io/badge/Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
-</p>
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wilson-augosto&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=wilson-augosto&show_icons=true&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" height="170" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=60&section=header&text=TECH%20STACK&fontColor=ffffff&fontSize=28&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wilson-augosto&theme=tokyonight&hide_border=true&border_radius=15" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,cpp,mysql,laravel,aws,git,vscode,linux&theme=light" />
 </p>
 
----
-
-## 🚀 What I’m Working On
-
-- Responsive front-end projects
-- UI/UX-inspired interfaces
-- Web scraping scripts for data collection
-- Networking and cybersecurity fundamentals
-
----
-
-## ⚡ Fun Zone
-
 <p align="center">
-  <i>"Networking isn’t just about cables, it’s about connecting people too."</i>
-  <br><br>
-  😆 <b>Fun fact:</b> I know how to eat with my mouth closed.
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=60&section=header&text=FOCUS%20AREAS&fontColor=ffffff&fontSize=28&animation=fadeIn" />
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/CYBERSECURITY-000000?style=for-the-badge&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/UI%2FUX-000000?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/FRONT--END-000000?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/WEB_SCRAPING-000000?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NETWORKING-000000?style=for-the-badge&logo=cisco&logoColor=white" />
+</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=60&section=header&text=GITHUB%20STATS&fontColor=ffffff&fontSize=28&animation=fadeIn" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=wilson-augosto&show_icons=true&theme=default&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=wilson-augosto&layout=compact&theme=default&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wilson-augosto&theme=default&hide_border=true" />
 </p>
