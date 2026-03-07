@@ -8,10 +8,11 @@
   
 </div>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=34&duration=2600&pause=900&color=000000&center=true&vCenter=true&width=800&lines=WILSON" alt="Wilson Title" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Audiowide&size=42&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=900&lines=WILSON" alt="Wilson Title" />
 </p>
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Rajdhani&size=20&duration=2600&pause=900&color=000000&center=true&vCenter=true&width=800&lines=Cybersecurity+%7C+UI%2FUX+%7C+Front-End+%7C+Web+Scraping;Network+Student+from+MSU-IIT;Building+and+Learning+Every+Day" alt="Subtitle" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=2600&pause=900&color=7DF9FF&center=true&vCenter=true&width=1000&lines=Cybersecurity+%7C+UI%2FUX+%7C+Front-End+%7C+Web+Scraping;Network+Student+from+MSU-IIT;Building+and+Learning+Every+Day" alt="Subtitle" />
 </p>
 
 <p align="center">
