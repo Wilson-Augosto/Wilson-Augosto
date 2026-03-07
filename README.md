@@ -1,17 +1,25 @@
+<table width="100%">
+  <tr>
+    <td width="15%" align="center" valign="top">
+      <img src="./assets/re108-cyber.gif" width="100%" alt="Left Backdrop" />
+      <br><br>
+      <img src="./assets/re108-cyber.gif" width="100%" alt="Left Backdrop 2" />
+      <br><br>
+      <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=13&duration=2200&pause=700&color=00F7FF&center=true&vCenter=true&width=130&lines=CYBER;3D;DESIGN;CODE" alt="Left Text" />
+    </td>
+
+    <td width="70%" align="center" valign="top">
+
 <div align="center">
-  <img 
-    src="https://tenor.com/b2pTf.gif" 
-    alt="Cyber Banner" 
-    width="100%" 
-  />
+  <img src="./assets/re108-cyber.gif" width="100%" alt="Cyber Banner" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=34&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=800&lines=WILSON" alt="Wilson Title" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=38&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=850&lines=WILSON" alt="Wilson Title" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Rajdhani&size=20&duration=2600&pause=900&color=B8F7FF&center=true&vCenter=true&width=800&lines=Cybersecurity+%7C+UI%2FUX+%7C+Front-End+%7C+Web+Scraping;Network+Student+from+MSU-IIT;Building+and+Learning+Every+Day" alt="Subtitle" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Rajdhani&size=22&duration=2500&pause=800&color=B8F7FF&center=true&vCenter=true&width=900&lines=Cybersecurity+%7C+UI%2FUX+%7C+Front-End+%7C+Web+Scraping;Network+Student+from+MSU-IIT;Building+Projects+with+Style" alt="Subtitle" />
 </p>
 
 <p align="center">
@@ -29,30 +37,35 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=ABOUT%20ME&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:020b14,50:0f2a3d,100:020b14&height=120&section=header&text=ABOUT%20ME&fontColor=EAFBFF&fontSize=34&animation=fadeIn" />
 </p>
 
-- 🎓 Network Student at **MSU-IIT**
-- 🔐 Interested in **Cybersecurity**
-- 🎨 Exploring **UI/UX Design**
-- 💻 Building **Front-End Projects**
-- 🕸️ Practicing **Web Scraping**
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="left" valign="top">
+      
+- 🎓 Network Student at **MSU-IIT**  
+- 🔐 Interested in **Cybersecurity**  
+- 🎨 Exploring **UI/UX Design**  
+- 💻 Building **Front-End Projects**  
+- 🕸️ Practicing **Web Scraping**  
 - 🌱 Learning **Linux, AWS, and Security Tools**
+
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/re108-cyber.gif" width="100%" alt="About Visual" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=TECH%20STACK&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:020b14,50:0f2a3d,100:020b14&height=120&section=header&text=TECH%20STACK&fontColor=EAFBFF&fontSize=34&animation=fadeIn" />
 </p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,cpp,mysql,laravel,aws,git,vscode,linux&theme=dark" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=FOCUS%20AREAS&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
 </p>
 
 <p align="center">
@@ -66,71 +79,71 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=PROJECTS&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:020b14,50:0f2a3d,100:020b14&height=120&section=header&text=FEATURED%20PROJECTS&fontColor=EAFBFF&fontSize=34&animation=fadeIn" />
 </p>
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <td width="33%" align="center">
+    <td width="33%" align="center" valign="top">
       <a href="https://github.com/wilson-augosto">
-        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="Web Scraping Project" />
+        <img src="./assets/re108-cyber.gif" width="100%" alt="Web Scraping Project" />
       </a>
       <br><br>
       <b>Web Scraping Projects</b>
       <br>
-      Python scripts for extracting, cleaning, and processing structured data.
+      Python-based data extraction, cleaning, and structured collection workflows.
     </td>
-    <td width="33%" align="center">
+    <td width="33%" align="center" valign="top">
       <a href="https://github.com/wilson-augosto">
-        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="Front-End Project" />
+        <img src="./assets/re108-cyber.gif" width="100%" alt="Front-End Project" />
       </a>
       <br><br>
       <b>Front-End Projects</b>
       <br>
-      Responsive interfaces using HTML, CSS, JavaScript, and modern layouts.
+      Responsive web interfaces focused on layout, usability, and visual polish.
     </td>
-    <td width="33%" align="center">
+    <td width="33%" align="center" valign="top">
       <a href="https://github.com/wilson-augosto">
-        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="UI UX Project" />
+        <img src="./assets/re108-cyber.gif" width="100%" alt="UI UX Project" />
       </a>
       <br><br>
       <b>UI/UX Concepts</b>
       <br>
-      Clean visual designs, wireframes, and user-centered interface ideas.
+      Interface concepts, wireframes, and user-centered design explorations.
     </td>
   </tr>
 </table>
 
 <br>
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <td width="33%" align="center">
+    <td width="33%" align="center" valign="top">
       <a href="https://github.com/wilson-augosto">
-        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="Networking Project" />
+        <img src="./assets/re108-cyber.gif" width="100%" alt="Networking Labs" />
       </a>
       <br><br>
       <b>Networking Labs</b>
       <br>
-      Router, switch, subnetting, CLI, and network configuration activities.
+      Router, switch, CLI, subnetting, and network configuration exercises.
     </td>
-    <td width="33%" align="center">
+    <td width="33%" align="center" valign="top">
       <a href="https://github.com/wilson-augosto">
-        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="Cybersecurity Project" />
+        <img src="./assets/re108-cyber.gif" width="100%" alt="Cybersecurity Learning" />
       </a>
       <br><br>
       <b>Cybersecurity Learning</b>
       <br>
-      Security awareness, Linux practice, and foundational cyber projects.
+      Security awareness, Linux hardening, and cybersecurity fundamentals.
     </td>
-    <td width="33%" align="center">
+    <td width="33%" align="center" valign="top">
       <a href="https://github.com/wilson-augosto">
-        <img src="https://tenor.com/b2pTf.gif" width="100%" alt="Cloud Project" />
+        <img src="./assets/re108-cyber.gif" width="100%" alt="Cloud Exploration" />
       </a>
       <br><br>
       <b>Cloud Exploration</b>
       <br>
-      AWS and cloud-related hands-on learning, labs, and experiments.
+      AWS labs, cloud basics, and infrastructure learning projects.
     </td>
   </tr>
 </table>
@@ -138,12 +151,12 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,50:0f1f2e,100:081018&height=58&section=header&text=GITHUB%20STATS&fontColor=EAFBFF&fontSize=28&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:020b14,50:0f2a3d,100:020b14&height=120&section=header&text=GITHUB%20STATS&fontColor=EAFBFF&fontSize=34&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wilson-augosto&show_icons=true&theme=transparent&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=wilson-augosto&layout=compact&theme=transparent&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=wilson-augosto&show_icons=true&theme=transparent&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=wilson-augosto&layout=compact&theme=transparent&hide_border=true" height="170" />
 </p>
 
 <p align="center">
@@ -153,5 +166,25 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:081018,50:10324a,100:081018&height=110&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:020b14,50:0f2a3d,100:020b14&height=120&section=header&text=CURRENTLY%20BUILDING&fontColor=EAFBFF&fontSize=34&animation=fadeIn" />
 </p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=20&duration=2400&pause=800&color=00F7FF&center=true&vCenter=true&width=850&lines=Responsive+Front-End+Interfaces;UI%2FUX-Inspired+Layouts;Python+Web+Scraping+Scripts;Networking+and+Cybersecurity+Foundations" alt="Currently Building" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020b14,50:0f2a3d,100:020b14&height=130&section=footer" />
+</p>
+
+    </td>
+
+    <td width="15%" align="center" valign="top">
+      <img src="./assets/re108-cyber.gif" width="100%" alt="Right Backdrop" />
+      <br><br>
+      <img src="./assets/re108-cyber.gif" width="100%" alt="Right Backdrop 2" />
+      <br><br>
+      <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=13&duration=2200&pause=700&color=00F7FF&center=true&vCenter=true&width=130&lines=SCRAPE;BUILD;SECURE;DESIGN" alt="Right Text" />
+    </td>
+  </tr>
+</table>
