@@ -2,7 +2,7 @@
   <img 
     src="https://64.media.tumblr.com/dff95a87fa4d50d5caca156e3cb292bc/5e6ca662833f3237-dc/s1920x1080/cf8fe6fa4597d8a7879676eaffc62238415dca40.gif" 
     alt="Cyber Animation"
-    width="220"
+    width="420"
   />
 </div>
   
